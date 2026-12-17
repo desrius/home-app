@@ -13,7 +13,7 @@ const sessionStatus = document.querySelector("#session-status");
 
 async function renderApps(session) {
   const visibleApps = (await platform.availableApps(session)).filter((app) => app.id !== "home");
-  const marks = { vacation: "U", news: "N", music: "K", profile: "I" };
+  const marks = { vacation: "U", contracts: "V", news: "N", music: "K", profile: "I" };
   grid.replaceChildren(...visibleApps.map((app) => {
     const link = document.createElement("a");
     link.className = `app-card app-card-${app.id}`;

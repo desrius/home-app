@@ -46,6 +46,7 @@ h2 { margin: 0; font-size: clamp(32px, 5vw, 48px); letter-spacing: -.05em; }
 .login-card small, .login-card .app-arrow { color: rgb(255 255 255 / 72%); }
 .login-card .app-mark { background: var(--lime); color: var(--green-dark); }
 .app-card-vacation .app-mark { background: var(--clay); }
+.app-card-contracts .app-mark { background: #a36e22; }
 .app-card-news .app-mark { background: #315f83; }
 .app-card-music .app-mark { background: #7c5795; }
 footer { display: flex; width: min(1160px, calc(100% - 48px)); justify-content: space-between; margin-inline: auto; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
