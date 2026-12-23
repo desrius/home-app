@@ -11,7 +11,7 @@
     "deploy": "pnpm build && wrangler deploy"
   },
   "dependencies": {
-    "@desrius/platform-client": "^0.1.1"
+    "@desrius/platform-client": "^0.1.2"
   },
   "devDependencies": {
     "vite": "^7.3.0",
