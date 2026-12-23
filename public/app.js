@@ -13,7 +13,22 @@ const settingsAccount = document.querySelector("#settings-account");
 const appSwitcher = document.querySelector("#app-switcher");
 const themeButton = document.querySelector("#theme-button");
 const sessionStatus = document.querySelector("#session-status");
+const settings = document.querySelector(".settings");
 const themeStorageKey = "imantas-theme";
+
+function closeSettings() {
+  if (settings.open) settings.open = false;
+}
+
+document.addEventListener("pointerdown", (event) => {
+  if (!settings.contains(event.target)) closeSettings();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !settings.open) return;
+  closeSettings();
+  settings.querySelector("summary").focus();
+});
 
 function setTheme(theme) {
   document.documentElement.dataset.imantasTheme = theme;
