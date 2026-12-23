@@ -3,7 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light">
+    <meta name="color-scheme" content="dark light">
+    <script>
+      (function () {
+        var cookie = document.cookie.split("; ").find(function (item) { return item.startsWith("imantas-theme="); });
+        var saved = cookie ? cookie.slice(15) : null;
+        try { saved = saved || localStorage.getItem("imantas-theme"); } catch (error) {}
+        var theme = saved === "dark" || saved === "light" ? saved : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.imantasTheme = theme;
+        document.querySelector('meta[name="color-scheme"]').content = theme;
+      }());
+    </script>
     <meta name="description" content="Deine IMANTAS-Apps an einem Ort.">
     <meta name="robots" content="noindex">
     <title>IMANTAS Apps</title>
@@ -16,7 +26,30 @@
       <a class="wordmark" href="/" aria-label="IMANTAS Apps Dashboard">IMANTAS</a>
       <div class="account">
         <span id="account-name"></span>
-        <button id="account-button" type="button">Anmelden</button>
+        <details class="settings">
+          <summary aria-label="Einstellungen öffnen" title="Einstellungen">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h6M14 7h6M4 17h2M10 17h10"/>
+              <circle cx="12" cy="7" r="2"/>
+              <circle cx="8" cy="17" r="2"/>
+            </svg>
+          </summary>
+          <div class="settings-menu">
+            <div class="settings-heading">
+              <strong>Einstellungen</strong>
+              <span id="settings-account">Öffentliche Ansicht</span>
+            </div>
+            <label class="settings-field">
+              <span>App wechseln</span>
+              <select id="app-switcher" aria-label="App wechseln"></select>
+            </label>
+            <button id="theme-button" class="settings-row" type="button">
+              <span>Darstellung</span>
+              <strong>Dunkelmodus aktivieren</strong>
+            </button>
+            <button id="account-button" class="settings-row account-action" type="button">Anmelden</button>
+          </div>
+        </details>
       </div>
     </header>
 
