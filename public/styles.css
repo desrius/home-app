@@ -43,7 +43,7 @@ a { color: inherit; }
 button { font: inherit; }
 .topbar { display: flex; min-height: 76px; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(28px, calc((100vw - 1160px) / 2)); border-bottom: 1px solid var(--line); background: var(--header); color: var(--ink); backdrop-filter: blur(14px); }
 .wordmark { font-size: 15px; font-weight: 850; letter-spacing: .14em; text-decoration: none; }
-.wordmark::after { display: inline-block; width: 7px; height: 7px; margin-left: 5px; border-radius: 50%; background: var(--clay); content: ""; }
+.wordmark::after { display: inline-block; width: 7px; height: 7px; margin-left: 5px; background: var(--clay); content: ""; }
 .account { display: flex; align-items: center; justify-content: flex-end; gap: 16px; min-height: 76px; }
 #account-name { font-size: 13px; font-weight: 650; }
 .settings { position: relative; display: flex; align-items: center; }
