@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@desrius/platform-client':
-        specifier: ^0.1.3
-        version: 0.1.3
+        specifier: ^0.1.4
+        version: 0.1.4
     devDependencies:
       vite:
         specifier: ^7.3.0
@@ -80,14 +80,14 @@ packages:
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
     engines: {node: '>=12'}
 
-  '@desrius/app-config@0.1.3':
-    resolution: {integrity: sha512-fQ/1Pvk7YI6AN2U5D7Znxu83yWGEhmStJzgT79EY9wX7eW2oH4gPM6TUTHaKap+mvo7rqneN+1JyMnkEQ1hj/w==, tarball: https://npm.pkg.github.com/download/@desrius/app-config/0.1.3/a56250a4cbac812327af418ac055a72a913fc3f5}
+  '@desrius/app-config@0.1.4':
+    resolution: {integrity: sha512-QG+lGe+PEO/eeND4ITWZaT55MkIW5L1wCqGLIToR/6GMQRQv4BdqGmCCH0Sa4pLjO0AFwiu15VNk0oMhrM0v8Q==, tarball: https://npm.pkg.github.com/download/@desrius/app-config/0.1.4/51c16f042373b217fcaa4d5ddb22bcdf24412091}
 
   '@desrius/auth-client@0.1.0':
     resolution: {integrity: sha512-9jlcgTF7UikqZCIZuDtQlnjFveCkCkvdw8wsEXMlqBBPJMEuyPDjdOKLzSsvF9e+mhU3GCyLOenrgBBdHsCTvQ==, tarball: https://npm.pkg.github.com/download/@desrius/auth-client/0.1.0/eceee65374ed8822adb220a596f6ef7ba02cbbaf}
 
-  '@desrius/platform-client@0.1.3':
-    resolution: {integrity: sha512-42MVnTOuZbB7Z5S+7ub/nUDeC/sfNSOw1TkTDtZvtHTvR6Q/awO0+ICWvapya4/Bw59AR0hVbXEyawIbBEsFJw==, tarball: https://npm.pkg.github.com/download/@desrius/platform-client/0.1.3/6280eec712c80f421c0d1042128a105fdb81d231}
+  '@desrius/platform-client@0.1.4':
+    resolution: {integrity: sha512-gtO/XrxP036w94Xmz+CzjI81dtU8yRg7NuMf2nSdddJxZeiJEVd7E2m6FQ2TuEwNZKm81AfudyYqNpyYYQIMng==, tarball: https://npm.pkg.github.com/download/@desrius/platform-client/0.1.4/d2b89aa9dc68c6d57c46c14a7d9e19c9776d54d4}
 
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
@@ -936,13 +936,13 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.9
 
-  '@desrius/app-config@0.1.3': {}
+  '@desrius/app-config@0.1.4': {}
 
   '@desrius/auth-client@0.1.0': {}
 
-  '@desrius/platform-client@0.1.3':
+  '@desrius/platform-client@0.1.4':
     dependencies:
-      '@desrius/app-config': 0.1.3
+      '@desrius/app-config': 0.1.4
       '@desrius/auth-client': 0.1.0
 
   '@emnapi/runtime@1.11.3':
