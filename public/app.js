@@ -1,5 +1,14 @@
 import { apps, createPlatformClient } from "@desrius/platform-client";
 
+const savingsApp = {
+  id: "savings",
+  name: "Savings",
+  url: "https://savings.imantas.de",
+  description: "Ersparnisse und Vermögensverlauf privat verfolgen",
+  requiresAuth: true
+};
+const availableApps = apps.some((app) => app.id === savingsApp.id) ? apps : [...apps, savingsApp];
+
 const authUrl = location.hostname === "localhost" || location.hostname === "127.0.0.1"
   ? "http://localhost:8788"
   : "https://auth.imantas.de";
@@ -57,7 +66,7 @@ themeButton.addEventListener("click", () => {
 
 initializeTheme();
 
-appSwitcher.replaceChildren(...apps.map((app) => {
+appSwitcher.replaceChildren(...availableApps.map((app) => {
   const option = document.createElement("option");
   option.value = app.id;
   option.textContent = app.name;
@@ -65,13 +74,13 @@ appSwitcher.replaceChildren(...apps.map((app) => {
   return option;
 }));
 appSwitcher.addEventListener("change", () => {
-  const target = apps.find((app) => app.id === appSwitcher.value);
+  const target = availableApps.find((app) => app.id === appSwitcher.value);
   if (target) location.assign(target.url);
 });
 
 async function renderApps(session) {
-  const visibleApps = apps.filter((app) => app.id !== "home");
-  const marks = { vacation: "U", contracts: "V", news: "N", music: "K", together: "T", bible: "B", prayer: "G", profile: "I" };
+  const visibleApps = availableApps.filter((app) => app.id !== "home");
+  const marks = { vacation: "U", contracts: "V", property: "H", savings: "S", news: "N", music: "K", together: "T", bible: "B", prayer: "G", profile: "I" };
   grid.replaceChildren(...visibleApps.map((app) => {
     const link = document.createElement("a");
     link.className = `app-card app-card-${app.id}`;
